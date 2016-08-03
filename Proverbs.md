@@ -5,6 +5,8 @@
 
 — [ウィキペディア][WikiJapanProv]
 
+- - -
+
 1. 一寸先は闇
 
   > issun saki wa yami
