@@ -6,6 +6,8 @@
 
 ## ルイについて (About me)
 
+> Rui ni tsuite
+
 私はルイです。私は生物学者です 😃 🌱   
 
 > Watashi wa Ruidesu. Watashi wa ikimonogaku-shadesu
