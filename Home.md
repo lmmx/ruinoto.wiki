@@ -2,7 +2,7 @@
 
 > Yōkoso!
 
-- Welcome to the ruinoto wiki!
+- Welcome [to the ruinoto wiki]!
 
 ## ルイについて (About me)
 
