@@ -1,10 +1,10 @@
-# ようこそ！ (Welcome!)
+# ようこそ！ `~` Welcome!
 
 > Yōkoso!
 
 - Welcome [to the ruinoto wiki]!
 
-## ルイについて (About me)
+## ルイについて `~` About me
 
 > Rui ni tsuite
 
