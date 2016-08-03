@@ -3,6 +3,8 @@
 - an idiomatic phrase (慣用句 kan'yōku), or.
 - a four-character idiom (四字熟語 yojijukugo).
 
+— [ウィキペディア][WikiJapanProv]
+
 1. 一寸先は闇
 
   > issun saki wa yami
