@@ -19,7 +19,6 @@
 
   - [to stay] three years on a rock
     - This proverb teaches the principle of perseverance by encouraging one to see an enterprise through to its conclusion.
-    - [...][WikiJapanProv]
 
 <!--
 
